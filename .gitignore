@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+
+# NuGet packages
+packages/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Costura embedded assemblies
+Costura32/
+
+# Fody auto-generated
+FodyWeavers.xsd
